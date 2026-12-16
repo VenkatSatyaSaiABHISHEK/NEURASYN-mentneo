@@ -5,6 +5,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initMobileMenu();
   initHeroNeuralCanvas();
   initNeuronSimulator();
+  initLifSimulator();
   initTechnologyPillars();
   initEcosystemExplorer();
   initChipLayerInspector();
@@ -800,4 +801,153 @@ function initInvestorModal() {
       if (e.target === termsModal) closeTerms();
     });
   }
+}
+
+/* -----------------------------------------------------------
+   9. Live Leaky Integrate-and-Fire (LIF) & IoT Simulator
+----------------------------------------------------------- */
+function initLifSimulator() {
+  const canvas = document.getElementById('lif-sim-canvas');
+  if (!canvas) return;
+
+  const ctx = canvas.getContext('2d');
+  const wSlider = document.getElementById('lif-w-slider');
+  const kSlider = document.getElementById('lif-k-slider');
+  const nSlider = document.getElementById('lif-n-slider');
+  const wVal = document.getElementById('lif-w-val');
+  const kVal = document.getElementById('lif-k-val');
+  const nVal = document.getElementById('lif-n-val');
+  const readout = document.getElementById('lif-live-readout');
+
+  let width = 0;
+  let height = 250;
+  let weight = parseFloat(wSlider?.value || 1.4);
+  let kNodes = parseInt(kSlider?.value || 6, 10);
+  let noise = parseFloat(nSlider?.value || 0.15);
+
+  const V_REST = -70;
+  const V_TH = -55;
+  const TAU = 18;
+  let V = V_REST;
+  const history = new Array(140).fill(V_REST);
+  const spikes = new Array(140).fill(false);
+  let frame = 0;
+  let recentSpikes = 0;
+
+  function resize() {
+    const rect = canvas.parentElement.getBoundingClientRect();
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    width = rect.width;
+    canvas.width = width * dpr;
+    canvas.height = height * dpr;
+    canvas.style.height = `${height}px`;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+
+  if (wSlider) {
+    wSlider.addEventListener('input', () => {
+      weight = parseFloat(wSlider.value);
+      if (wVal) wVal.textContent = weight.toFixed(1);
+    });
+  }
+  if (kSlider) {
+    kSlider.addEventListener('input', () => {
+      kNodes = parseInt(kSlider.value, 10);
+      if (kVal) kVal.textContent = `${kNodes} nodes`;
+    });
+  }
+  if (nSlider) {
+    nSlider.addEventListener('input', () => {
+      noise = parseFloat(nSlider.value);
+      if (nVal) nVal.textContent = noise.toFixed(2);
+    });
+  }
+
+  function step() {
+    frame++;
+    // Synaptic input current I_syn from K IoT nodes weighted by w + noise
+    const baseInput = (0.4 + 0.16 * kNodes) * weight * 14;
+    const randNoise = (Math.random() - 0.5) * noise * 45;
+    const I_syn = baseInput + randNoise;
+
+    // Euler integration of LIF: tau * dV/dt = -(V - V_rest) + I_syn
+    const dV = (-(V - V_REST) + I_syn) / TAU;
+    V += dV;
+
+    let fired = false;
+    if (V >= V_TH) {
+      fired = true;
+      V = V_REST;
+      recentSpikes++;
+    }
+
+    history.push(V);
+    history.shift();
+    spikes.push(fired);
+    spikes.shift();
+
+    if (frame % 25 === 0 && readout) {
+      const hz = Math.round((spikes.filter(Boolean).length / 140) * 60);
+      const state = hz > 4 ? 'ACTIVE INFERENCE' : 'LOW-POWER IDLE';
+      readout.textContent = `V(t) = ${history[history.length - 1].toFixed(1)} mV · Rate: ${hz} Hz · IoT: ${state}`;
+    }
+
+    // Draw
+    ctx.clearRect(0, 0, width, height);
+
+    const mapY = (mv) => {
+      const norm = (mv - -75) / (-45 - -75); // -75mV bottom, -45mV top
+      return height - 24 - norm * (height - 48);
+    };
+
+    // Threshold line V_th = -55mV
+    const yTh = mapY(V_TH);
+    ctx.beginPath();
+    ctx.setLineDash([5, 5]);
+    ctx.moveTo(16, yTh);
+    ctx.lineTo(width - 16, yTh);
+    ctx.strokeStyle = 'rgba(245, 158, 11, 0.65)';
+    ctx.lineWidth = 1.2;
+    ctx.stroke();
+    ctx.setLineDash([]);
+
+    ctx.fillStyle = '#f59e0b';
+    ctx.font = '500 10px "IBM Plex Mono", monospace';
+    ctx.fillText('V_th = -55 mV (Spike Threshold)', 20, yTh - 6);
+
+    // Resting line V_rest = -70mV
+    const yRest = mapY(V_REST);
+    ctx.fillStyle = '#71717a';
+    ctx.fillText('V_rest = -70 mV', 20, yRest + 13);
+
+    // Draw V(t) curve
+    ctx.beginPath();
+    history.forEach((val, idx) => {
+      const x = 16 + (idx / (history.length - 1)) * (width - 32);
+      const y = mapY(val);
+      if (idx === 0) ctx.moveTo(x, y);
+      else ctx.lineTo(x, y);
+    });
+    ctx.strokeStyle = '#38bdf8';
+    ctx.lineWidth = 2;
+    ctx.stroke();
+
+    // Draw spike verticals
+    spikes.forEach((isSpike, idx) => {
+      if (!isSpike) return;
+      const x = 16 + (idx / (spikes.length - 1)) * (width - 32);
+      ctx.beginPath();
+      ctx.moveTo(x, yTh);
+      ctx.lineTo(x, 18);
+      ctx.strokeStyle = '#fafafa';
+      ctx.lineWidth = 2;
+      ctx.stroke();
+    });
+
+    requestAnimationFrame(step);
+  }
+
+  resize();
+  step();
+  window.addEventListener('resize', resize);
 }

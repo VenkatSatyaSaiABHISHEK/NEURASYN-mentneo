@@ -7,6 +7,9 @@
   <meta name="description" content="NEURASYN is a Mentneo DeepTech Venture building a future where humans and intelligent machines coexist, communicate, collaborate, and evolve together." />
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true}, {left: '$', right: '$', display: false}]});"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -25,6 +28,7 @@
       <nav class="hidden lg:flex items-center gap-7 text-[13px] font-medium text-zinc-400">
         <a href="#vision" class="hover:text-white transition">Vision</a>
         <a href="#neuron" class="hover:text-white transition">Neural Sync</a>
+        <a href="#deep-science" class="hover:text-white transition">Deep Math &amp; IoT</a>
         <a href="#chip" class="hover:text-white transition">2.2mm Chip</a>
         <a href="#technologies" class="hover:text-white transition">Technologies</a>
         <a href="#roadmap" class="hover:text-white transition">Roadmap</a>
@@ -275,6 +279,131 @@
       </div>
     </div>
   </main>
+
+  <!-- DEEP SCIENCE: MATHEMATICAL FORMULAS, DEEP LEARNING & IOT ARCHITECTURE -->
+  <section id="deep-science" class="py-24 border-b border-zinc-800/80 bg-[#0c0c10]">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+      <div class="max-w-3xl mb-14 reveal">
+        <span class="font-mono-editorial text-xs uppercase tracking-widest text-sky-400">Deep Science &amp; Mathematical Architecture</span>
+        <h2 class="font-serif-editorial text-4xl sm:text-5xl text-white mt-2">
+          How Neural Networks, Neuromorphic Silicon &amp; IoT Actually Work
+        </h2>
+        <p class="text-zinc-400 mt-4 text-sm sm:text-base leading-relaxed">
+          Beyond high-level vision, NEURASYN&rsquo;s architecture is grounded in computational neuroscience, spiking neural dynamics, multi-modal deep learning, and federated edge-IoT intelligence.
+        </p>
+      </div>
+
+      <!-- 3 Core Mathematical Pillars -->
+      <div class="grid lg:grid-cols-3 gap-6 mb-12 reveal">
+        <!-- Formula 1: Leaky Integrate-and-Fire (2.2mm Neuromorphic Silicon) -->
+        <div class="editorial-panel p-7 flex flex-col justify-between">
+          <div>
+            <div class="font-mono-editorial text-[11px] uppercase tracking-widest text-sky-400 mb-2">01 &middot; Biological-to-Silicon</div>
+            <h3 class="font-serif-editorial text-2xl text-white mb-3">Leaky Integrate-and-Fire (LIF)</h3>
+            <div class="p-4 bg-zinc-950 border border-zinc-800 text-zinc-100 text-sm overflow-x-auto mb-4">
+              $$\tau_m \frac{dV(t)}{dt} = -\big(V(t) - V_{\text{rest}}\big) + R_m I_{\text{syn}}(t)$$
+            </div>
+            <p class="text-xs text-zinc-400 leading-relaxed">
+              Inside our 2.2mm neuromorphic core, incoming synaptic current $I_{\text{syn}}(t)$ charges membrane potential $V(t)$. When $V(t) \ge V_{\text{th}}$, an event-driven spike fires—eliminating continuous clock-cycle waste and achieving microwatt power.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-zinc-800 font-mono-editorial text-[11px] text-zinc-500">
+            Spike Condition: $V(t) \ge V_{\text{th}} \rightarrow \text{Reset } V_{\text{rest}}$
+          </div>
+        </div>
+
+        <!-- Formula 2: Multi-Modal Deep Knowledge Compilation -->
+        <div class="editorial-panel p-7 flex flex-col justify-between">
+          <div>
+            <div class="font-mono-editorial text-[11px] uppercase tracking-widest text-sky-400 mb-2">02 &middot; Deep Learning Core</div>
+            <h3 class="font-serif-editorial text-2xl text-white mb-3">Unified Knowledge Compilation</h3>
+            <div class="p-4 bg-zinc-950 border border-zinc-800 text-zinc-100 text-xs overflow-x-auto mb-4 space-y-2">
+              $$\mathbf{z} = \text{Attention}\!\left(\mathbf{Q}_{\text{human}}, \mathbf{K}_{\text{IoT}}, \mathbf{V}_{\text{ctx}}\right)$$
+              $$\mathbf{h}^{(l+1)} = \sigma\!\left(\mathbf{W}^{(l)}\mathbf{h}^{(l)} + \mathbf{b}^{(l)}\right)$$
+            </div>
+            <p class="text-xs text-zinc-400 leading-relaxed">
+              Different human knowledge modalities (neural intent, language, vision, physical telemetry) are compiled into a single latent vector $\mathbf{z}$. Cross-attention weights what matters most, while deep layers $\mathbf{W}^{(l)}$ reason and predict intent.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-zinc-800 font-mono-editorial text-[11px] text-zinc-500">
+            Optimization: $\theta_{t+1} = \theta_t - \eta \nabla_\theta \mathcal{L}(\theta)$
+          </div>
+        </div>
+
+        <!-- Formula 3: Federated Neural Network in IoT -->
+        <div class="editorial-panel p-7 flex flex-col justify-between">
+          <div>
+            <div class="font-mono-editorial text-[11px] uppercase tracking-widest text-sky-400 mb-2">03 &middot; Neural Networks in IoT</div>
+            <h3 class="font-serif-editorial text-2xl text-white mb-3">Federated Edge Aggregation</h3>
+            <div class="p-4 bg-zinc-950 border border-zinc-800 text-zinc-100 text-sm overflow-x-auto mb-4">
+              $$\mathbf{W}_{\text{global}} = \sum_{k=1}^{K} \frac{n_k}{N}\,\mathbf{W}_k$$
+            </div>
+            <p class="text-xs text-zinc-400 leading-relaxed">
+              IoT devices run compact edge neural networks locally on sensor streams—never exposing raw private human or neural data. Only encrypted weight updates $\mathbf{W}_k$ are aggregated into the global ecosystem intelligence $\mathbf{W}_{\text{global}}$.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-zinc-800 font-mono-editorial text-[11px] text-zinc-500">
+            Privacy-Preserving &middot; Low-Bandwidth Edge Inference
+          </div>
+        </div>
+      </div>
+
+      <!-- INTERACTIVE "SEE IT WORK": LIVE LIF SPIKE & IOT NEURAL PIPELINE -->
+      <div class="editorial-panel p-6 sm:p-8 reveal">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6 mb-6">
+          <div>
+            <span class="font-mono-editorial text-[11px] uppercase tracking-widest text-sky-400">Interactive Mathematical Lab &mdash; See It Work</span>
+            <h3 class="font-serif-editorial text-2xl sm:text-3xl text-white mt-1">
+              Live Synaptic Input &rarr; Membrane Potential $V(t)$ &rarr; IoT Node Decision
+            </h3>
+          </div>
+          <div class="font-mono-editorial text-xs px-4 py-2 bg-zinc-950 border border-zinc-800 text-sky-400">
+            <span id="lif-live-readout">V(t) = -65.0 mV &middot; Spikes/s: 14 Hz &middot; IoT State: SYNCED</span>
+          </div>
+        </div>
+
+        <div class="grid lg:grid-cols-12 gap-8 items-center">
+          <!-- Controls -->
+          <div class="lg:col-span-4 space-y-5">
+            <div>
+              <div class="flex justify-between text-xs font-mono-editorial text-zinc-300 mb-1.5">
+                <span>Synaptic Weight ($w$)</span>
+                <span id="lif-w-val" class="text-sky-400">1.4</span>
+              </div>
+              <input id="lif-w-slider" type="range" min="0.4" max="2.6" step="0.1" value="1.4" class="w-full accent-sky-400 cursor-pointer" />
+            </div>
+            <div>
+              <div class="flex justify-between text-xs font-mono-editorial text-zinc-300 mb-1.5">
+                <span>IoT Sensor Streams ($K$)</span>
+                <span id="lif-k-val" class="text-sky-400">6 nodes</span>
+              </div>
+              <input id="lif-k-slider" type="range" min="1" max="12" step="1" value="6" class="w-full accent-sky-400 cursor-pointer" />
+            </div>
+            <div>
+              <div class="flex justify-between text-xs font-mono-editorial text-zinc-300 mb-1.5">
+                <span>Signal Noise ($\epsilon$)</span>
+                <span id="lif-n-val" class="text-sky-400">0.15</span>
+              </div>
+              <input id="lif-n-slider" type="range" min="0.02" max="0.5" step="0.02" value="0.15" class="w-full accent-sky-400 cursor-pointer" />
+            </div>
+
+            <div class="p-4 bg-zinc-950 border border-zinc-800 text-xs text-zinc-400 leading-relaxed">
+              <strong class="text-white block mb-1">How IoT + Neural Net Executes:</strong>
+              1. $K$ IoT sensors sample environment.<br />
+              2. Edge LIF neurons encode spikes only on change.<br />
+              3. Deep attention fuses spikes with human intent.<br />
+              4. Actuators respond in real time.
+            </div>
+          </div>
+
+          <!-- Live Membrane Potential & Spike Graph -->
+          <div class="lg:col-span-8">
+            <canvas id="lif-sim-canvas" class="w-full block bg-zinc-950 border border-zinc-800"></canvas>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <!-- 04. OUR TECHNOLOGY PILLARS (FULL MATTER INTERACTIVE EXPLORER) -->
   <section id="technologies" class="py-24 border-b border-zinc-800/80">

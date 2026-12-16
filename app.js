@@ -291,15 +291,15 @@ function initNeuronSimulator() {
     // 3. Draw Soma (Neuron Cell Body)
     const somaPulse = pulses.some((p) => p.progress < 0.15) ? 4 : 0;
     const gradSoma = ctx.createRadialGradient(somaX, somaY, 4, somaX, somaY, 24 + somaPulse);
-    gradSoma.addColorStop(0, '#ffffff');
-    gradSoma.addColorStop(0.55, '#1e40af');
-    gradSoma.addColorStop(1, '#111113');
+    gradSoma.addColorStop(0, '#e0f2fe');
+    gradSoma.addColorStop(0.55, '#38bdf8');
+    gradSoma.addColorStop(1, '#0369a1');
     ctx.beginPath();
     ctx.arc(somaX, somaY, 20 + somaPulse * 0.4, 0, Math.PI * 2);
     ctx.fillStyle = gradSoma;
     ctx.fill();
-    ctx.strokeStyle = '#ffffff';
-    ctx.lineWidth = 2;
+    ctx.strokeStyle = '#fafafa';
+    ctx.lineWidth = 1.5;
     ctx.stroke();
 
     // Nucleus
@@ -364,9 +364,9 @@ function initNeuronSimulator() {
     const machineActive = pulses.some((p) => p.progress >= 0.78);
     ctx.save();
     ctx.translate(machineX, midY);
-    ctx.fillStyle = machineActive ? '#ecfdf5' : '#ffffff';
-    ctx.strokeStyle = machineActive ? '#059669' : '#cbd5e1';
-    ctx.lineWidth = 2;
+    ctx.fillStyle = machineActive ? '#064e3b' : '#18181d';
+    ctx.strokeStyle = machineActive ? '#34d399' : '#3f3f46';
+    ctx.lineWidth = 1.8;
     ctx.beginPath();
     ctx.roundRect(-28, -26, 56, 52, 12);
     ctx.fill();
@@ -375,16 +375,16 @@ function initNeuronSimulator() {
     // Machine icon (robotic node rings)
     ctx.beginPath();
     ctx.arc(0, -3, 11, 0, Math.PI * 2);
-    ctx.strokeStyle = machineActive ? '#059669' : '#2563eb';
+    ctx.strokeStyle = machineActive ? '#34d399' : '#38bdf8';
     ctx.lineWidth = 2;
     ctx.stroke();
     ctx.beginPath();
     ctx.arc(0, -3, 4, 0, Math.PI * 2);
-    ctx.fillStyle = machineActive ? '#059669' : '#2563eb';
+    ctx.fillStyle = machineActive ? '#34d399' : '#38bdf8';
     ctx.fill();
 
-    ctx.fillStyle = '#0f172a';
-    ctx.font = '600 8px "JetBrains Mono", monospace';
+    ctx.fillStyle = '#fafafa';
+    ctx.font = '600 8px "IBM Plex Mono", monospace';
     ctx.textAlign = 'center';
     ctx.fillText('MACHINE', 0, 19);
     ctx.restore();
@@ -413,13 +413,13 @@ function initNeuronSimulator() {
       // Draw crisp signal packet
       ctx.beginPath();
       ctx.arc(px, midY, 5.5, 0, Math.PI * 2);
-      ctx.fillStyle = p.progress < 0.5 ? '#111113' : '#1e40af';
+      ctx.fillStyle = p.progress < 0.5 ? '#fafafa' : '#38bdf8';
       ctx.fill();
 
       ctx.beginPath();
       ctx.arc(px, midY, 11, 0, Math.PI * 2);
       ctx.fillStyle =
-        p.progress < 0.5 ? 'rgba(17, 17, 19, 0.14)' : 'rgba(30, 64, 175, 0.18)';
+        p.progress < 0.5 ? 'rgba(250, 250, 250, 0.2)' : 'rgba(56, 189, 248, 0.25)';
       ctx.fill();
 
       // Spike in waveform when passing chip
@@ -433,7 +433,7 @@ function initNeuronSimulator() {
     }
 
     // 9. Stage Labels
-    ctx.fillStyle = '#52525b';
+    ctx.fillStyle = '#a1a1aa';
     ctx.font = '600 9.5px "Inter", sans-serif';
     ctx.textAlign = 'center';
     ctx.fillText('01. Neuron', somaX, midY + 52);
@@ -448,7 +448,7 @@ function initNeuronSimulator() {
     const waveTop = height - 48;
     const waveLeft = 24;
     const waveW = width - 48;
-    ctx.fillStyle = 'rgba(241, 245, 249, 0.85)';
+    ctx.fillStyle = 'rgba(24, 24, 29, 0.9)';
     ctx.beginPath();
     ctx.roundRect(waveLeft, waveTop - 16, waveW, 40, 8);
     ctx.fill();
@@ -460,7 +460,7 @@ function initNeuronSimulator() {
       if (idx === 0) ctx.moveTo(wx, wy);
       else ctx.lineTo(wx, wy);
     });
-    ctx.strokeStyle = '#1e40af';
+    ctx.strokeStyle = '#38bdf8';
     ctx.lineWidth = 1.6;
     ctx.stroke();
 
@@ -583,8 +583,8 @@ function initTechnologyPillars() {
       listEl.innerHTML = data.focus
         .map(
           (item) =>
-            `<li class="flex items-center gap-3 text-zinc-700 text-sm border border-zinc-200 bg-white px-4 py-3">
-              <span class="w-1.5 h-1.5 rounded-full bg-blue-800 shrink-0"></span>
+            `<li class="flex items-center gap-3 text-zinc-300 text-sm border border-zinc-800 bg-zinc-900/60 px-4 py-3">
+              <span class="w-1.5 h-1.5 rounded-full bg-sky-400 shrink-0"></span>
               <span>${item}</span>
             </li>`
         )

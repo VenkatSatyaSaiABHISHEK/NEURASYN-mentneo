@@ -23,8 +23,8 @@
     const currentPos = new Float32Array(COUNT * 3);
     const colors = new Float32Array(COUNT * 3);
 
-    const ink = new THREE.Color(0x111113);
-    const cobalt = new THREE.Color(0x1e40af);
+    const ink = new THREE.Color(0xf4f4f5);
+    const cobalt = new THREE.Color(0x38bdf8);
     const slate = new THREE.Color(0x71717a);
 
     for (let i = 0; i < COUNT; i++) {

@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>NEURASYN — A Mentneo DeepTech Venture</title>
-  <meta name="description" content="NEURASYN is a Mentneo DeepTech Venture building a unified ecosystem where biological intelligence and intelligent machines coexist, communicate, and evolve together." />
+  <meta name="description" content="NEURASYN is a Mentneo DeepTech Venture building a future where humans and intelligent machines coexist, communicate, collaborate, and evolve together." />
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -12,332 +12,246 @@
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body class="text-zinc-900 antialiased selection:bg-zinc-900 selection:text-white">
+<body class="text-zinc-100 antialiased selection:bg-sky-400 selection:text-zinc-950">
 
   <!-- NAVIGATION (Single Page) -->
   <header class="fixed top-0 inset-x-0 z-50 nav-editorial">
     <div class="max-w-7xl mx-auto px-6 lg:px-10 h-16 flex items-center justify-between">
       <a href="#top" class="flex items-baseline gap-3">
-        <span class="font-semibold tracking-tight text-base text-zinc-950">NEURASYN</span>
-        <span class="font-mono-editorial text-[11px] uppercase tracking-widest text-zinc-500">Mentneo Venture</span>
+        <span class="font-semibold tracking-tight text-base text-white">NEURASYN</span>
+        <span class="font-mono-editorial text-[11px] uppercase tracking-widest text-sky-400">Mentneo Venture</span>
       </a>
 
-      <nav class="hidden lg:flex items-center gap-7 text-[13px] font-medium text-zinc-600">
-        <a href="#duality" class="hover:text-zinc-950 transition">Vision</a>
-        <a href="#neuron" class="hover:text-zinc-950 transition">Neuron</a>
-        <a href="#chip" class="hover:text-zinc-950 transition">2.2mm Chip</a>
-        <a href="#ecosystem" class="hover:text-zinc-950 transition">Ecosystem</a>
-        <a href="#investors" class="hover:text-zinc-950 transition">Investors</a>
+      <nav class="hidden lg:flex items-center gap-7 text-[13px] font-medium text-zinc-400">
+        <a href="#vision" class="hover:text-white transition">Vision</a>
+        <a href="#neuron" class="hover:text-white transition">Neural Sync</a>
+        <a href="#chip" class="hover:text-white transition">2.2mm Chip</a>
+        <a href="#technologies" class="hover:text-white transition">Technologies</a>
+        <a href="#roadmap" class="hover:text-white transition">Roadmap</a>
+        <a href="#investors" class="hover:text-white transition">Investors</a>
       </nav>
 
-      <button data-open-modal="investor" class="hidden lg:inline-flex px-5 py-2 rounded-full bg-zinc-950 text-white text-xs font-medium hover:bg-blue-900 transition">
+      <button data-open-modal="investor" class="hidden lg:inline-flex px-5 py-2 rounded-full bg-white text-zinc-950 text-xs font-semibold hover:bg-sky-400 transition">
         Become an Investor
       </button>
 
-      <button id="mobile-menu-btn" class="lg:hidden p-2 text-zinc-800" aria-label="Toggle menu">
+      <button id="mobile-menu-btn" class="lg:hidden p-2 text-zinc-200" aria-label="Toggle menu">
         <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 7.5h16.5M3.75 16.5h16.5" />
         </svg>
       </button>
     </div>
 
-    <div id="mobile-menu" class="hidden lg:hidden bg-[#faf9f6] border-b border-zinc-200 px-6 py-4 space-y-2.5 text-sm font-medium text-zinc-700">
-      <a href="#duality" class="block">Vision &amp; Duality</a>
-      <a href="#neuron" class="block">Biological Neuron</a>
+    <div id="mobile-menu" class="hidden lg:hidden bg-[#09090b] border-b border-zinc-800 px-6 py-4 space-y-2.5 text-sm font-medium text-zinc-300">
+      <a href="#vision" class="block">Vision &amp; Mission</a>
+      <a href="#neuron" class="block">Neural Sync</a>
       <a href="#chip" class="block">2.2mm Chip</a>
-      <a href="#ecosystem" class="block">Ecosystem &amp; Pillars</a>
-      <a href="#investors" class="block font-semibold text-zinc-950">Investor Relations</a>
+      <a href="#technologies" class="block">Technology Pillars</a>
+      <a href="#roadmap" class="block">Roadmap</a>
+      <a href="#investors" class="block font-semibold text-white">Investor Relations</a>
     </div>
   </header>
 
-  <!-- UNIVERSAL MORPHING 3D VISUAL STORYTELLING -->
-  <main id="top" class="pt-20">
+  <!-- UPPER MORPHING 3D SCROLLYTELLING SECTION -->
+  <main id="top" class="pt-20 border-b border-zinc-800/80">
     <div class="max-w-7xl mx-auto px-6 lg:px-10">
       <div class="grid lg:grid-cols-12 gap-10 items-start">
 
-        <!-- LEFT COLUMN: VISUAL STORY CHAPTERS -->
+        <!-- LEFT COLUMN: RICH EDITORIAL MATTER + VISUALS -->
         <div class="lg:col-span-6 space-y-20 py-10 lg:py-16">
 
           <!-- 00: HERO -->
           <section data-morph-shape="cortex" class="min-h-[68vh] flex flex-col justify-center">
-            <div class="font-mono-editorial text-xs uppercase tracking-[0.2em] text-zinc-500 mb-5">
+            <div class="font-mono-editorial text-xs uppercase tracking-[0.2em] text-sky-400 mb-5">
               NEURASYN &mdash; A Mentneo DeepTech Venture
             </div>
-            <h1 class="font-serif-editorial text-5xl sm:text-6xl xl:text-7xl text-zinc-950 leading-[0.98]">
+            <h1 class="font-serif-editorial text-5xl sm:text-6xl xl:text-7xl text-white leading-[0.98]">
               One Ecosystem.<br />
-              <span class="italic text-blue-900">Two Intelligences.</span><br />
+              <span class="italic text-sky-400">Two Intelligences.</span><br />
               One Connected World.
             </h1>
-            <p class="text-zinc-600 text-base mt-6 max-w-md leading-relaxed">
-              Where biological intelligence and intelligent machines coexist, communicate, and evolve together.
+            <p class="text-zinc-400 text-base sm:text-lg mt-6 max-w-lg leading-relaxed">
+              Building a future where humans and intelligent machines coexist, communicate, collaborate, and evolve together—uniting neuroscience, 2.2mm semiconductor engineering, AI, and robotics.
             </p>
             <div class="mt-8 flex flex-wrap gap-3">
-              <a href="#duality" class="px-6 py-3 rounded-full bg-zinc-950 text-white text-xs font-medium hover:bg-blue-900 transition">
-                Explore the Story &darr;
+              <a href="#vision" class="px-6 py-3 rounded-full bg-white text-zinc-950 text-xs font-semibold hover:bg-sky-400 transition">
+                Explore Our Vision
               </a>
-              <button data-open-modal="investor" class="px-6 py-3 rounded-full border border-zinc-300 text-zinc-900 text-xs font-medium hover:border-zinc-950 transition">
-                Investor Brief
-              </button>
+              <a href="#technologies" class="px-6 py-3 rounded-full border border-zinc-700 text-zinc-200 text-xs font-medium hover:border-white transition">
+                Discover Our Technologies
+              </a>
             </div>
 
-            <div class="mt-12 pt-6 border-t border-zinc-200 grid grid-cols-3 gap-4 max-w-md">
+            <div class="mt-12 pt-6 border-t border-zinc-800 grid grid-cols-3 gap-4 max-w-md">
               <div>
-                <div class="font-mono-editorial text-[10px] text-zinc-400">CHIP DIE</div>
-                <div class="text-lg font-semibold text-zinc-950">2.2 mm</div>
+                <div class="font-mono-editorial text-[10px] text-zinc-500">SILICON DIE</div>
+                <div class="text-lg font-semibold text-white">2.2 mm</div>
               </div>
               <div>
-                <div class="font-mono-editorial text-[10px] text-zinc-400">PILLARS</div>
-                <div class="text-lg font-semibold text-zinc-950">6 Core IP</div>
+                <div class="font-mono-editorial text-[10px] text-zinc-500">CORE PILLARS</div>
+                <div class="text-lg font-semibold text-white">6 Domains</div>
               </div>
               <div>
-                <div class="font-mono-editorial text-[10px] text-zinc-400">PARENT</div>
-                <div class="text-lg font-semibold text-zinc-950">Mentneo</div>
+                <div class="font-mono-editorial text-[10px] text-zinc-500">VENTURE</div>
+                <div class="text-lg font-semibold text-white">Mentneo</div>
               </div>
             </div>
           </section>
 
-          <!-- 01: TWO INTELLIGENCES (VISUAL CARDS + SCHEMATIC) -->
-          <section id="duality" data-morph-shape="duality" class="min-h-[65vh] flex flex-col justify-center">
-            <span class="font-mono-editorial text-xs uppercase tracking-widest text-zinc-400">01 &mdash; The Convergence</span>
-            <h2 class="font-serif-editorial text-4xl sm:text-5xl text-zinc-950 mt-2 mb-6">
-              Human &times; Machine
+          <!-- 01: THE FUTURE WE ENVISION -->
+          <section id="vision" data-morph-shape="duality" class="min-h-[65vh] flex flex-col justify-center">
+            <span class="font-mono-editorial text-xs uppercase tracking-widest text-sky-400">01 &mdash; The Future We Envision</span>
+            <h2 class="font-serif-editorial text-4xl sm:text-5xl text-white mt-2 mb-4">
+              Beyond Human Intelligence. Beyond Machine Intelligence.
             </h2>
-            <div class="editorial-panel p-5 mb-4">
-              <svg viewBox="0 0 520 110" class="w-full h-24" fill="none">
-                <path d="M20 55 C55 20, 95 90, 130 55 C165 20, 205 90, 240 55" stroke="#111113" stroke-width="1.5" />
-                <circle cx="260" cy="55" r="14" stroke="#1e40af" stroke-width="1.5" fill="#faf9f6" />
-                <circle cx="260" cy="55" r="4" fill="#1e40af" />
-                <path d="M280 55 H325 V30 H375 V80 H425 V55 H500" stroke="#1e40af" stroke-width="1.5" />
-                <text x="20" y="18" font-family="IBM Plex Mono, monospace" font-size="9" fill="#71717a">BIOLOGICAL WAVE</text>
-                <text x="385" y="18" font-family="IBM Plex Mono, monospace" font-size="9" fill="#1e40af">DIGITAL PRECISION</text>
-              </svg>
-            </div>
-            <div class="grid sm:grid-cols-2 gap-4">
-              <div class="editorial-panel p-6">
-                <div class="font-mono-editorial text-[11px] text-zinc-400 mb-2">BIOLOGICAL</div>
-                <div class="font-serif-editorial text-2xl text-zinc-950 mb-3">Human Intelligence</div>
-                <div class="flex flex-wrap gap-1.5 text-[11px] font-mono-editorial text-zinc-700">
-                  <span class="px-2.5 py-1 border border-zinc-200">Consciousness</span>
-                  <span class="px-2.5 py-1 border border-zinc-200">Creativity</span>
-                  <span class="px-2.5 py-1 border border-zinc-200">Emotion</span>
-                </div>
+            <p class="text-zinc-400 text-sm sm:text-base leading-relaxed mb-5">
+              Human beings and machines represent two different forms of intelligence. At NEURASYN, we are working towards a future where humans and intelligent machines interact naturally, share information, collaborate on complex tasks, and operate together in the physical world.
+            </p>
+
+            <div class="grid sm:grid-cols-2 gap-4 mb-4">
+              <div class="editorial-panel p-5">
+                <div class="font-mono-editorial text-[11px] text-sky-400 mb-2">BIOLOGICAL INTELLIGENCE</div>
+                <div class="font-serif-editorial text-2xl text-white mb-2">What Humans Bring</div>
+                <p class="text-xs text-zinc-400 leading-relaxed mb-3">
+                  Consciousness, creativity, emotions, biological intelligence, and the ability to experience the world.
+                </p>
               </div>
-              <div class="editorial-panel p-6">
-                <div class="font-mono-editorial text-[11px] text-blue-900 mb-2">ARTIFICIAL</div>
-                <div class="font-serif-editorial text-2xl text-zinc-950 mb-3">Machine Intelligence</div>
-                <div class="flex flex-wrap gap-1.5 text-[11px] font-mono-editorial text-zinc-700">
-                  <span class="px-2.5 py-1 border border-zinc-200">Computation</span>
-                  <span class="px-2.5 py-1 border border-zinc-200">Precision</span>
-                  <span class="px-2.5 py-1 border border-zinc-200">Speed</span>
-                </div>
+              <div class="editorial-panel p-5">
+                <div class="font-mono-editorial text-[11px] text-sky-400 mb-2">ARTIFICIAL INTELLIGENCE</div>
+                <div class="font-serif-editorial text-2xl text-white mb-2">What Machines Bring</div>
+                <p class="text-xs text-zinc-400 leading-relaxed mb-3">
+                  Computational power, precision, automation, speed, and scalable artificial intelligence.
+                </p>
               </div>
             </div>
-            <div class="mt-4 p-5 border border-zinc-200 bg-white text-sm text-zinc-700">
-              Not replacing humans—building one unified ecosystem where both advance together.
+
+            <div class="editorial-panel p-5 text-sm text-zinc-300">
+              We believe the next evolution of technology is not about replacing humans with machines. It is about creating an ecosystem where both can advance together.
             </div>
           </section>
 
-          <!-- 02: BIOLOGICAL NEURON SIGNAL FLOW -->
-          <section id="neuron" data-morph-shape="neuron" class="min-h-[65vh] flex flex-col justify-center">
-            <span class="font-mono-editorial text-xs uppercase tracking-widest text-zinc-400">02 &mdash; Neural Interface</span>
-            <h2 class="font-serif-editorial text-4xl sm:text-5xl text-zinc-950 mt-2 mb-6">
-              How a Neuron Syncs
+          <!-- 02 & 03: MISSION & VISION + NEURAL SYNC -->
+          <section id="neuron" data-morph-shape="neuron" class="min-h-[70vh] flex flex-col justify-center">
+            <span class="font-mono-editorial text-xs uppercase tracking-widest text-sky-400">02 &amp; 03 &mdash; Mission, Vision &amp; Neural Sync</span>
+            <h2 class="font-serif-editorial text-4xl sm:text-5xl text-white mt-2 mb-4">
+              Connecting Two Worlds. Building One Ecosystem.
             </h2>
-            <div class="grid grid-cols-4 gap-2 mb-4 text-center">
-              <div class="editorial-panel p-3.5">
-                <div class="font-mono-editorial text-[10px] text-zinc-400">01</div>
-                <div class="text-xs font-semibold text-zinc-900 mt-1">Dendrites</div>
-                <div class="text-[11px] text-zinc-500">Intake</div>
-              </div>
-              <div class="editorial-panel p-3.5">
-                <div class="font-mono-editorial text-[10px] text-zinc-400">02</div>
-                <div class="text-xs font-semibold text-zinc-900 mt-1">Axon</div>
-                <div class="text-[11px] text-zinc-500">Impulse</div>
-              </div>
-              <div class="editorial-panel p-3.5">
-                <div class="font-mono-editorial text-[10px] text-blue-900">03</div>
-                <div class="text-xs font-semibold text-zinc-900 mt-1">2.2mm Chip</div>
-                <div class="text-[11px] text-zinc-500">Decode</div>
-              </div>
-              <div class="editorial-panel p-3.5">
-                <div class="font-mono-editorial text-[10px] text-zinc-400">04</div>
-                <div class="text-xs font-semibold text-zinc-900 mt-1">Machine</div>
-                <div class="text-[11px] text-zinc-500">Action</div>
-              </div>
-            </div>
+            <p class="text-zinc-400 text-sm sm:text-base leading-relaxed mb-5">
+              Our mission is to develop the technologies and infrastructure that enable seamless interaction between biological intelligence and artificial intelligence—uniting neuroscience, semiconductor engineering, AI, robotics, and connected devices.
+            </p>
 
-            <!-- Compact Live Waveform -->
+            <ul class="space-y-2 text-xs sm:text-sm text-zinc-300 mb-6">
+              <li class="flex gap-2.5"><span class="text-sky-400">&bull;</span> Humans communicate with intelligent machines through natural and neural interfaces.</li>
+              <li class="flex gap-2.5"><span class="text-sky-400">&bull;</span> Machines understand human instructions, context, and intentions.</li>
+              <li class="flex gap-2.5"><span class="text-sky-400">&bull;</span> Intelligent robots collaborate with humans in everyday environments.</li>
+              <li class="flex gap-2.5"><span class="text-sky-400">&bull;</span> Connected devices coordinate intelligently with people and other machines.</li>
+              <li class="flex gap-2.5"><span class="text-sky-400">&bull;</span> Biological and artificial intelligence solve complex challenges together.</li>
+            </ul>
+
+            <!-- Live Action Potential Signal Lab -->
             <div class="editorial-panel p-4">
               <div class="flex items-center justify-between mb-2">
-                <span class="font-mono-editorial text-[11px] text-zinc-500">LIVE ACTION POTENTIAL TRACE</span>
-                <button id="sim-trigger-btn" class="px-3 py-1 rounded-full bg-zinc-950 text-white text-[11px] font-medium hover:bg-blue-900 transition">
+                <span class="font-mono-editorial text-[11px] text-zinc-400">LIVE ACTION POTENTIAL TRACE</span>
+                <button id="sim-trigger-btn" class="px-3 py-1 rounded-full bg-sky-400 text-zinc-950 text-[11px] font-semibold hover:bg-sky-300 transition">
                   Fire Pulse
                 </button>
               </div>
               <canvas id="neuron-sim-canvas" class="w-full block"></canvas>
-              <div class="mt-3 pt-3 border-t border-zinc-200 flex justify-between font-mono-editorial text-[11px] text-zinc-600">
-                <span>Latency: <strong id="sim-latency-val" class="text-zinc-950">&lt; 2.4 ms</strong></span>
-                <span>Channels: <strong id="sim-bandwidth-val" class="text-zinc-950">1,024 ch</strong></span>
-                <span>Power: <strong id="sim-power-val" class="text-zinc-950">Ultra-Low &micro;W</strong></span>
+              <div class="mt-3 pt-3 border-t border-zinc-800 flex justify-between font-mono-editorial text-[11px] text-zinc-400">
+                <span>Latency: <strong id="sim-latency-val" class="text-white">&lt; 2.4 ms</strong></span>
+                <span>Channels: <strong id="sim-bandwidth-val" class="text-white">1,024 ch</strong></span>
+                <span>Power: <strong id="sim-power-val" class="text-white">Ultra-Low &micro;W</strong></span>
               </div>
             </div>
           </section>
 
-          <!-- 03: THE 2.2MM CHIP -->
+          <!-- THE 2.2MM CHIP -->
           <section id="chip" data-morph-shape="chip" class="min-h-[65vh] flex flex-col justify-center">
-            <span class="font-mono-editorial text-xs uppercase tracking-widest text-zinc-400">03 &mdash; Semiconductor R&amp;D</span>
-            <h2 class="font-serif-editorial text-4xl sm:text-5xl text-zinc-950 mt-2 mb-6">
+            <span class="font-mono-editorial text-xs uppercase tracking-widest text-sky-400">NEURASYN Microchip Technology</span>
+            <h2 class="font-serif-editorial text-4xl sm:text-5xl text-white mt-2 mb-4">
               The 2.2mm Neural Chip
             </h2>
+            <p class="text-zinc-400 text-sm sm:text-base leading-relaxed mb-5">
+              Our dedicated semiconductor research explores a miniaturized 2.2mm neural implant and processing architecture—smaller than a grain of rice (~6mm)—built for high-density neural interfaces.
+            </p>
 
-            <!-- Visual Scale Comparison + Architectural Cutaway SVG -->
+            <!-- Scale + Cutaway SVG -->
             <div class="editorial-panel p-5 mb-4 grid sm:grid-cols-2 gap-6 items-center">
               <div class="flex items-center justify-around text-center">
                 <div>
-                  <div class="w-12 h-4 rounded-full bg-zinc-200 mx-auto"></div>
-                  <div class="font-mono-editorial text-[11px] text-zinc-500 mt-2">Rice (~6mm)</div>
+                  <div class="w-12 h-4 rounded-full bg-zinc-700 mx-auto"></div>
+                  <div class="font-mono-editorial text-[11px] text-zinc-400 mt-2">Rice (~6mm)</div>
                 </div>
                 <div>
-                  <div class="w-4 h-4 bg-zinc-950 mx-auto"></div>
-                  <div class="font-mono-editorial text-[11px] font-semibold text-blue-900 mt-2">2.2mm Die</div>
+                  <div class="w-4 h-4 bg-sky-400 mx-auto"></div>
+                  <div class="font-mono-editorial text-[11px] font-semibold text-sky-400 mt-2">2.2mm Die</div>
                 </div>
                 <div>
-                  <div class="w-2 h-2 rounded-full bg-zinc-400 mx-auto"></div>
-                  <div class="font-mono-editorial text-[11px] text-zinc-500 mt-2">~1mm</div>
+                  <div class="w-2 h-2 rounded-full bg-zinc-500 mx-auto"></div>
+                  <div class="font-mono-editorial text-[11px] text-zinc-400 mt-2">~1mm</div>
                 </div>
               </div>
               <svg viewBox="0 0 220 96" class="w-full h-20" fill="none">
-                <rect x="40" y="10" width="140" height="10" stroke="#71717a" stroke-width="1" fill="#faf9f6" />
-                <rect x="55" y="28" width="110" height="14" stroke="#1e40af" stroke-width="1.4" fill="#111113" />
-                <rect x="35" y="50" width="150" height="10" stroke="#111113" stroke-width="1" fill="#e4e4e7" />
-                <path d="M60 66 V82 M85 66 V82 M110 66 V82 M135 66 V82 M160 66 V82" stroke="#b45309" stroke-width="1.5" />
-                <text x="110" y="94" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8" fill="#71717a">4-LAYER 2.2MM ARCHITECTURE</text>
+                <rect x="40" y="10" width="140" height="10" stroke="#71717a" stroke-width="1" fill="#18181d" />
+                <rect x="55" y="28" width="110" height="14" stroke="#38bdf8" stroke-width="1.4" fill="#09090b" />
+                <rect x="35" y="50" width="150" height="10" stroke="#a1a1aa" stroke-width="1" fill="#27272a" />
+                <path d="M60 66 V82 M85 66 V82 M110 66 V82 M135 66 V82 M160 66 V82" stroke="#f59e0b" stroke-width="1.5" />
+                <text x="110" y="94" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8" fill="#a1a1aa">4-LAYER 2.2MM ARCHITECTURE</text>
               </svg>
             </div>
 
-            <!-- 4 Silicon Layers -->
-            <div class="grid sm:grid-cols-2 gap-3">
-              <div class="editorial-panel p-4">
-                <div class="font-mono-editorial text-[10px] text-zinc-400">LAYER 01</div>
-                <div class="text-sm font-semibold text-zinc-950 mt-0.5">Signal Acquisition</div>
-                <div class="text-xs text-zinc-500 mt-1">Micro-electrode neural capture</div>
-              </div>
-              <div class="editorial-panel p-4">
-                <div class="font-mono-editorial text-[10px] text-zinc-400">LAYER 02</div>
-                <div class="text-sm font-semibold text-zinc-950 mt-0.5">Analog Front-End</div>
-                <div class="text-xs text-zinc-500 mt-1">Sub-&micro;W noise filtering</div>
-              </div>
-              <div class="editorial-panel p-4">
-                <div class="font-mono-editorial text-[10px] text-blue-900">LAYER 03</div>
-                <div class="text-sm font-semibold text-zinc-950 mt-0.5">Neuromorphic Core</div>
-                <div class="text-xs text-zinc-500 mt-1">Event-driven spike processing</div>
-              </div>
-              <div class="editorial-panel p-4">
-                <div class="font-mono-editorial text-[10px] text-zinc-400">LAYER 04</div>
-                <div class="text-sm font-semibold text-zinc-950 mt-0.5">Secure Telemetry</div>
-                <div class="text-xs text-zinc-500 mt-1">Low-energy AI link</div>
-              </div>
+            <div class="grid sm:grid-cols-2 gap-3 text-xs text-zinc-300">
+              <div class="editorial-panel p-4">&bull; Miniaturized neural processing architecture</div>
+              <div class="editorial-panel p-4">&bull; Neural signal acquisition &amp; processing</div>
+              <div class="editorial-panel p-4">&bull; Low-power neuromorphic computing research</div>
+              <div class="editorial-panel p-4">&bull; AI-enabled neural interfaces &amp; device integration</div>
             </div>
           </section>
 
-          <!-- 04: 6 TECHNOLOGY PILLARS & IMPACT -->
+          <!-- 05: THE NEURASYN ECOSYSTEM -->
           <section id="ecosystem" data-morph-shape="ecosystem" class="min-h-[65vh] flex flex-col justify-center">
-            <span class="font-mono-editorial text-xs uppercase tracking-widest text-zinc-400">04 &mdash; Full-Stack IP</span>
-            <h2 class="font-serif-editorial text-4xl sm:text-5xl text-zinc-950 mt-2 mb-6">
-              6 Technology Pillars
+            <span class="font-mono-editorial text-xs uppercase tracking-widest text-sky-400">05 &mdash; The NEURASYN Ecosystem</span>
+            <h2 class="font-serif-editorial text-4xl sm:text-5xl text-white mt-2 mb-4">
+              Two Forms of Intelligence. One Shared World.
             </h2>
-            <div class="editorial-panel p-2 mb-4 overflow-hidden">
-              <img src="assets/ecosystem-vision.jpg" alt="NEURASYN Unified Human-Machine Ecosystem" class="w-full h-44 object-cover" />
-            </div>
-            <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+            <div class="space-y-3 text-xs sm:text-sm">
               <div class="editorial-panel p-4">
-                <div class="font-mono-editorial text-[10px] text-blue-900">01</div>
-                <div class="text-sm font-semibold text-zinc-950 mt-1">Neurotech</div>
-                <div class="text-[11px] text-zinc-500 mt-0.5">BCI &amp; Neural Signals</div>
+                <strong class="text-white block">HUMAN INTELLIGENCE</strong>
+                <span class="text-zinc-400">Biological intelligence, creativity, reasoning, emotions, perception, and human experience.</span>
               </div>
               <div class="editorial-panel p-4">
-                <div class="font-mono-editorial text-[10px] text-blue-900">02</div>
-                <div class="text-sm font-semibold text-zinc-950 mt-1">Neurochip</div>
-                <div class="text-[11px] text-zinc-500 mt-0.5">2.2mm Neuromorphic</div>
+                <strong class="text-white block">ARTIFICIAL INTELLIGENCE</strong>
+                <span class="text-zinc-400">Computational intelligence, learning systems, machine reasoning, and autonomous capabilities.</span>
               </div>
               <div class="editorial-panel p-4">
-                <div class="font-mono-editorial text-[10px] text-blue-900">03</div>
-                <div class="text-sm font-semibold text-zinc-950 mt-1">Machine AI</div>
-                <div class="text-[11px] text-zinc-500 mt-0.5">Robotics &amp; Autonomy</div>
+                <strong class="text-white block">NEURAL INTERFACES</strong>
+                <span class="text-zinc-400">Technology that explores communication between biological neural systems and electronic systems.</span>
               </div>
               <div class="editorial-panel p-4">
-                <div class="font-mono-editorial text-[10px] text-blue-900">04</div>
-                <div class="text-sm font-semibold text-zinc-950 mt-1">Human HCI</div>
-                <div class="text-[11px] text-zinc-500 mt-0.5">Assistive Interfaces</div>
+                <strong class="text-white block">INTELLIGENT MACHINES</strong>
+                <span class="text-zinc-400">Robots, computers, autonomous systems, and connected devices interacting with the physical world.</span>
               </div>
               <div class="editorial-panel p-4">
-                <div class="font-mono-editorial text-[10px] text-blue-900">05</div>
-                <div class="text-sm font-semibold text-zinc-950 mt-1">Connected</div>
-                <div class="text-[11px] text-zinc-500 mt-0.5">IoT &amp; Smart Spaces</div>
-              </div>
-              <div class="editorial-panel p-4">
-                <div class="font-mono-editorial text-[10px] text-blue-900">06</div>
-                <div class="text-sm font-semibold text-zinc-950 mt-1">Unified AI</div>
-                <div class="text-[11px] text-zinc-500 mt-0.5">Shared Ecosystem</div>
+                <strong class="text-white block">UNIFIED ECOSYSTEM</strong>
+                <span class="text-zinc-400">The infrastructure that enables humans and machines to communicate, coordinate, and collaborate.</span>
               </div>
             </div>
           </section>
 
-          <!-- 05: ROADMAP & INVESTOR THESIS -->
-          <section id="investors" data-morph-shape="roadmap" class="min-h-[70vh] flex flex-col justify-center">
-            <span class="font-mono-editorial text-xs uppercase tracking-widest text-zinc-400">05 &mdash; Roadmap &amp; Investors</span>
-            <h2 class="font-serif-editorial text-4xl sm:text-5xl text-zinc-950 mt-2 mb-6">
-              Invest in the Next Era.
+          <!-- INVESTOR RELATIONS SUMMARY -->
+          <section data-morph-shape="roadmap" class="min-h-[55vh] flex flex-col justify-center">
+            <span class="font-mono-editorial text-xs uppercase tracking-widest text-sky-400">DeepTech Capital Horizon</span>
+            <h2 class="font-serif-editorial text-4xl sm:text-5xl text-white mt-2 mb-4">
+              Invest in the Next Era of Intelligence.
             </h2>
-
-            <!-- 4 Phase Visual Timeline -->
-            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 mb-5">
-              <div class="editorial-panel p-3.5">
-                <div class="font-mono-editorial text-[10px] text-blue-900">PHASE 01</div>
-                <div class="text-xs font-semibold text-zinc-950 mt-1">Foundation</div>
-              </div>
-              <div class="editorial-panel p-3.5">
-                <div class="font-mono-editorial text-[10px] text-blue-900">PHASE 02</div>
-                <div class="text-xs font-semibold text-zinc-950 mt-1">2.2mm &amp; BCI</div>
-              </div>
-              <div class="editorial-panel p-3.5">
-                <div class="font-mono-editorial text-[10px] text-blue-900">PHASE 03</div>
-                <div class="text-xs font-semibold text-zinc-950 mt-1">Integration</div>
-              </div>
-              <div class="editorial-panel p-3.5">
-                <div class="font-mono-editorial text-[10px] text-blue-900">PHASE 04</div>
-                <div class="text-xs font-semibold text-zinc-950 mt-1">Unified World</div>
-              </div>
-            </div>
-
-            <!-- R&D Capital Allocation -->
-            <div class="editorial-panel p-6 mb-5">
-              <div class="font-mono-editorial text-[11px] uppercase tracking-widest text-zinc-500 mb-4">R&amp;D Resource Allocation</div>
-              <div class="space-y-3 text-xs">
-                <div>
-                  <div class="flex justify-between mb-1"><span>2.2mm Neurochip &amp; Silicon</span><span class="font-mono-editorial">35%</span></div>
-                  <div class="w-full h-1.5 bg-zinc-200"><div class="h-full bg-zinc-950" style="width: 35%"></div></div>
-                </div>
-                <div>
-                  <div class="flex justify-between mb-1"><span>BCI &amp; Neuroscience</span><span class="font-mono-editorial">30%</span></div>
-                  <div class="w-full h-1.5 bg-zinc-200"><div class="h-full bg-blue-900" style="width: 30%"></div></div>
-                </div>
-                <div>
-                  <div class="flex justify-between mb-1"><span>Machine AI &amp; Robotics</span><span class="font-mono-editorial">20%</span></div>
-                  <div class="w-full h-1.5 bg-zinc-200"><div class="h-full bg-zinc-600" style="width: 20%"></div></div>
-                </div>
-                <div>
-                  <div class="flex justify-between mb-1"><span>Ecosystem &amp; Safety</span><span class="font-mono-editorial">15%</span></div>
-                  <div class="w-full h-1.5 bg-zinc-200"><div class="h-full bg-zinc-400" style="width: 15%"></div></div>
-                </div>
-              </div>
-            </div>
-
+            <p class="text-zinc-400 text-sm sm:text-base leading-relaxed mb-6">
+              NEURASYN is building foundational IP across neural technology research, 2.2mm semiconductor development, brain-computer interfaces, AI &amp; robotics, and human-machine ecosystem infrastructure.
+            </p>
             <div class="flex flex-wrap gap-3">
-              <button data-open-modal="investor" class="px-6 py-3 rounded-full bg-zinc-950 text-white text-xs font-medium hover:bg-blue-900 transition">
+              <button data-open-modal="investor" class="px-6 py-3 rounded-full bg-white text-zinc-950 text-xs font-semibold hover:bg-sky-400 transition">
                 Become an Investor
               </button>
-              <button data-open-modal="partner" class="px-6 py-3 rounded-full border border-zinc-300 text-zinc-900 text-xs font-medium hover:border-zinc-950 transition">
+              <button data-open-modal="partner" class="px-6 py-3 rounded-full border border-zinc-700 text-white text-xs font-medium hover:border-white transition">
                 Strategic Partnerships
               </button>
             </div>
@@ -348,10 +262,10 @@
         <!-- RIGHT COLUMN: BORDERLESS STICKY 3D MORPHING PARTICLE STAGE -->
         <div class="lg:col-span-6 lg:sticky lg:top-20 py-6 lg:py-10">
           <div class="relative h-[340px] sm:h-[400px] lg:h-[460px] flex items-center justify-center overflow-hidden">
-            <div class="absolute top-2 left-2 z-10 font-mono-editorial text-[10px] uppercase tracking-widest text-zinc-500">
+            <div class="absolute top-2 left-2 z-10 font-mono-editorial text-[10px] uppercase tracking-widest text-sky-400">
               <span id="morph-stage-label">00 &middot; NEURAL CORTEX</span>
             </div>
-            <div class="absolute bottom-2 right-2 z-10 font-mono-editorial text-[10px] uppercase tracking-widest text-zinc-400">
+            <div class="absolute bottom-2 right-2 z-10 font-mono-editorial text-[10px] uppercase tracking-widest text-zinc-500">
               Drag 3D
             </div>
             <div id="morph-3d-stage" class="w-full h-full cursor-grab active:cursor-grabbing"></div>
@@ -362,64 +276,367 @@
     </div>
   </main>
 
+  <!-- 04. OUR TECHNOLOGY PILLARS (FULL MATTER INTERACTIVE EXPLORER) -->
+  <section id="technologies" class="py-24 border-b border-zinc-800/80">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+      <div class="max-w-3xl mb-12 reveal">
+        <span class="font-mono-editorial text-xs uppercase tracking-widest text-sky-400">04 &mdash; Our Technology Pillars</span>
+        <h2 class="font-serif-editorial text-4xl sm:text-5xl text-white mt-2">
+          Building the Infrastructure of Human-Machine Intelligence.
+        </h2>
+      </div>
+
+      <div class="grid lg:grid-cols-12 border border-zinc-800 bg-[#111115] reveal">
+        <div class="lg:col-span-5 border-b lg:border-b-0 lg:border-r border-zinc-800">
+          <button data-pillar="01" class="pillar-row active w-full text-left px-6 py-5 flex items-center justify-between">
+            <div>
+              <span class="pillar-idx font-mono-editorial text-xs text-zinc-500 block">01 &mdash; NEUROTECH</span>
+              <span class="font-medium text-base">Brain-Computer Interfaces</span>
+            </div>
+            <span>&rarr;</span>
+          </button>
+          <button data-pillar="02" class="pillar-row w-full text-left px-6 py-5 flex items-center justify-between">
+            <div>
+              <span class="pillar-idx font-mono-editorial text-xs text-zinc-500 block">02 &mdash; NEUROCHIP</span>
+              <span class="font-medium text-base">Next-Generation Neural Computing</span>
+            </div>
+            <span>&rarr;</span>
+          </button>
+          <button data-pillar="03" class="pillar-row w-full text-left px-6 py-5 flex items-center justify-between">
+            <div>
+              <span class="pillar-idx font-mono-editorial text-xs text-zinc-500 block">03 &mdash; MACHINE INTELLIGENCE</span>
+              <span class="font-medium text-base">Building Intelligence for Machines</span>
+            </div>
+            <span>&rarr;</span>
+          </button>
+          <button data-pillar="04" class="pillar-row w-full text-left px-6 py-5 flex items-center justify-between">
+            <div>
+              <span class="pillar-idx font-mono-editorial text-xs text-zinc-500 block">04 &mdash; HUMAN INTELLIGENCE</span>
+              <span class="font-medium text-base">New Ways to Interact</span>
+            </div>
+            <span>&rarr;</span>
+          </button>
+          <button data-pillar="05" class="pillar-row w-full text-left px-6 py-5 flex items-center justify-between">
+            <div>
+              <span class="pillar-idx font-mono-editorial text-xs text-zinc-500 block">05 &mdash; CONNECTED THINGS</span>
+              <span class="font-medium text-base">Connecting the Physical World</span>
+            </div>
+            <span>&rarr;</span>
+          </button>
+          <button data-pillar="06" class="pillar-row w-full text-left px-6 py-5 flex items-center justify-between border-b-0">
+            <div>
+              <span class="pillar-idx font-mono-editorial text-xs text-zinc-500 block">06 &mdash; UNIFIED INTELLIGENCE</span>
+              <span class="font-medium text-base">One Ecosystem. Multiple Intelligences.</span>
+            </div>
+            <span>&rarr;</span>
+          </button>
+        </div>
+
+        <div class="lg:col-span-7 p-8 sm:p-12">
+          <span id="pillar-detail-badge" class="font-mono-editorial text-xs uppercase tracking-widest text-sky-400">
+            PILLAR 01 &mdash; NEUROTECH
+          </span>
+          <h3 id="pillar-detail-title" class="font-serif-editorial text-3xl sm:text-4xl text-white mt-3">
+            Brain-Computer Interfaces &amp; Neural Interaction
+          </h3>
+          <p id="pillar-detail-sub" class="text-zinc-300 font-medium mt-2 text-sm sm:text-base">
+            Interpreting neural signals to establish new forms of human-computer interaction.
+          </p>
+          <p id="pillar-detail-desc" class="text-zinc-400 mt-4 text-sm sm:text-base leading-relaxed">
+            Researching technologies that enable computers and machines to interpret neural signals safely, accurately, and naturally—bridging biological intent with digital execution.
+          </p>
+
+          <div class="mt-8">
+            <div class="font-mono-editorial text-xs uppercase tracking-widest text-zinc-500 mb-3">Focus Areas</div>
+            <ul id="pillar-detail-list" class="grid sm:grid-cols-2 gap-2.5">
+              <li class="flex items-center gap-3 text-zinc-300 text-sm border border-zinc-800 bg-zinc-900/60 px-4 py-3">
+                <span class="w-1.5 h-1.5 rounded-full bg-sky-400 shrink-0"></span>
+                <span>Brain-Computer Interfaces (BCI)</span>
+              </li>
+              <li class="flex items-center gap-3 text-zinc-300 text-sm border border-zinc-800 bg-zinc-900/60 px-4 py-3">
+                <span class="w-1.5 h-1.5 rounded-full bg-sky-400 shrink-0"></span>
+                <span>Neural Signal Acquisition</span>
+              </li>
+              <li class="flex items-center gap-3 text-zinc-300 text-sm border border-zinc-800 bg-zinc-900/60 px-4 py-3">
+                <span class="w-1.5 h-1.5 rounded-full bg-sky-400 shrink-0"></span>
+                <span>Neural Signal Processing</span>
+              </li>
+              <li class="flex items-center gap-3 text-zinc-300 text-sm border border-zinc-800 bg-zinc-900/60 px-4 py-3">
+                <span class="w-1.5 h-1.5 rounded-full bg-sky-400 shrink-0"></span>
+                <span>Non-invasive Neural Interfaces</span>
+              </li>
+              <li class="flex items-center gap-3 text-zinc-300 text-sm border border-zinc-800 bg-zinc-900/60 px-4 py-3">
+                <span class="w-1.5 h-1.5 rounded-full bg-sky-400 shrink-0"></span>
+                <span>Future Implantable Neural Technologies</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06. WHERE THIS TECHNOLOGY CAN MAKE A DIFFERENCE -->
+  <section class="py-24 border-b border-zinc-800/80">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+      <div class="max-w-3xl mb-12 reveal">
+        <span class="font-mono-editorial text-xs uppercase tracking-widest text-sky-400">06 &mdash; Where This Technology Can Make a Difference</span>
+        <h2 class="font-serif-editorial text-4xl sm:text-5xl text-white mt-2">
+          Transforming How the World Works.
+        </h2>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 border-t border-l border-zinc-800 reveal">
+        <div class="p-8 border-r border-b border-zinc-800 bg-[#111115]">
+          <div class="font-mono-editorial text-xs text-sky-400 mb-3">01</div>
+          <h3 class="font-serif-editorial text-2xl text-white mb-2">Healthcare &amp; Assistive Technology</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed">Advanced neural interfaces, rehabilitation technologies, and assistive systems for people with disabilities.</p>
+        </div>
+        <div class="p-8 border-r border-b border-zinc-800 bg-[#111115]">
+          <div class="font-mono-editorial text-xs text-sky-400 mb-3">02</div>
+          <h3 class="font-serif-editorial text-2xl text-white mb-2">Smart Living</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed">Intelligent environments where humans and connected devices interact naturally.</p>
+        </div>
+        <div class="p-8 border-r border-b border-zinc-800 bg-[#111115]">
+          <div class="font-mono-editorial text-xs text-sky-400 mb-3">03</div>
+          <h3 class="font-serif-editorial text-2xl text-white mb-2">Robotics &amp; Manufacturing</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed">Machines that collaborate with people in industrial and real-world environments.</p>
+        </div>
+        <div class="p-8 border-r border-b border-zinc-800 bg-[#111115]">
+          <div class="font-mono-editorial text-xs text-sky-400 mb-3">04</div>
+          <h3 class="font-serif-editorial text-2xl text-white mb-2">Transportation</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed">Intelligent systems connecting humans, vehicles, sensors, and infrastructure.</p>
+        </div>
+        <div class="p-8 border-r border-b border-zinc-800 bg-[#111115]">
+          <div class="font-mono-editorial text-xs text-sky-400 mb-3">05</div>
+          <h3 class="font-serif-editorial text-2xl text-white mb-2">Scientific Research</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed">New approaches to neuroscience, neural computing, and human-machine interaction.</p>
+        </div>
+        <div class="p-8 border-r border-b border-zinc-800 bg-[#111115]">
+          <div class="font-mono-editorial text-xs text-sky-400 mb-3">06</div>
+          <h3 class="font-serif-editorial text-2xl text-white mb-2">Future Computing</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed">New computing architectures and interaction models beyond conventional keyboards, screens, and touch interfaces.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07. OUR APPROACH & 08. LONG-TERM ROADMAP -->
+  <section id="roadmap" class="py-24 border-b border-zinc-800/80">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+      <div class="max-w-3xl mb-12 reveal">
+        <span class="font-mono-editorial text-xs uppercase tracking-widest text-sky-400">07 &mdash; Our Approach</span>
+        <h2 class="font-serif-editorial text-4xl sm:text-5xl text-white mt-2">
+          Research. Engineer. Integrate. Evolve.
+        </h2>
+        <p class="text-zinc-400 mt-4 text-sm sm:text-base leading-relaxed">
+          We believe building the future requires scientific research, hardware engineering, interdisciplinary collaboration, and long-term innovation—committed to responsible innovation, human safety, privacy, and ethical technology development.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-4 mb-20 reveal">
+        <div class="editorial-panel p-5">
+          <div class="font-mono-editorial text-xs text-sky-400 mb-2">01 · RESEARCH</div>
+          <p class="text-xs text-zinc-300 leading-relaxed">Explore neuroscience, computing, and machine intelligence.</p>
+        </div>
+        <div class="editorial-panel p-5">
+          <div class="font-mono-editorial text-xs text-sky-400 mb-2">02 · ENGINEER</div>
+          <p class="text-xs text-zinc-300 leading-relaxed">Develop neural interfaces, semiconductor systems, and intelligent hardware.</p>
+        </div>
+        <div class="editorial-panel p-5">
+          <div class="font-mono-editorial text-xs text-sky-400 mb-2">03 · BUILD</div>
+          <p class="text-xs text-zinc-300 leading-relaxed">Create AI, robotics, and connected-device technologies.</p>
+        </div>
+        <div class="editorial-panel p-5">
+          <div class="font-mono-editorial text-xs text-sky-400 mb-2">04 · INTEGRATE</div>
+          <p class="text-xs text-zinc-300 leading-relaxed">Connect individual technologies through shared infrastructure.</p>
+        </div>
+        <div class="editorial-panel p-5">
+          <div class="font-mono-editorial text-xs text-sky-400 mb-2">05 · EVOLVE</div>
+          <p class="text-xs text-zinc-300 leading-relaxed">Continuously improve through research, testing, and responsible development.</p>
+        </div>
+      </div>
+
+      <!-- 08. ROADMAP -->
+      <div class="max-w-3xl mb-10 reveal">
+        <span class="font-mono-editorial text-xs uppercase tracking-widest text-sky-400">08 &mdash; The Long-Term Roadmap</span>
+        <h3 class="font-serif-editorial text-4xl text-white mt-2">
+          From Neural Research to a Connected World.
+        </h3>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-5 reveal">
+        <div class="editorial-panel p-6 border-t-2 border-t-sky-400">
+          <span class="font-mono-editorial text-xs text-sky-400">PHASE 01</span>
+          <h4 class="font-serif-editorial text-2xl text-white mt-1 mb-3">Foundation</h4>
+          <ul class="space-y-1.5 text-xs text-zinc-400">
+            <li>&bull; Neural signal research</li>
+            <li>&bull; AI-based signal processing</li>
+            <li>&bull; Non-invasive BCI prototypes</li>
+            <li>&bull; Machine intelligence foundations</li>
+            <li>&bull; Connected-device experiments</li>
+          </ul>
+        </div>
+        <div class="editorial-panel p-6 border-t-2 border-t-sky-400">
+          <span class="font-mono-editorial text-xs text-sky-400">PHASE 02</span>
+          <h4 class="font-serif-editorial text-2xl text-white mt-1 mb-3">Technology Development</h4>
+          <ul class="space-y-1.5 text-xs text-zinc-400">
+            <li>&bull; Neural interface prototypes</li>
+            <li>&bull; Neuromorphic computing &amp; 2.2mm chip</li>
+            <li>&bull; Intelligent robotics systems</li>
+            <li>&bull; Human-machine communication frameworks</li>
+            <li>&bull; Unified device architecture</li>
+          </ul>
+        </div>
+        <div class="editorial-panel p-6 border-t-2 border-t-sky-400">
+          <span class="font-mono-editorial text-xs text-sky-400">PHASE 03</span>
+          <h4 class="font-serif-editorial text-2xl text-white mt-1 mb-3">Ecosystem Integration</h4>
+          <ul class="space-y-1.5 text-xs text-zinc-400">
+            <li>&bull; Neural-to-machine interfaces</li>
+            <li>&bull; Human-robot collaboration</li>
+            <li>&bull; Connected intelligent environments</li>
+            <li>&bull; Distributed intelligence infrastructure</li>
+          </ul>
+        </div>
+        <div class="editorial-panel p-6 border-t-2 border-t-sky-400">
+          <span class="font-mono-editorial text-xs text-sky-400">PHASE 04</span>
+          <h4 class="font-serif-editorial text-2xl text-white mt-1 mb-3">The Unified Future</h4>
+          <p class="text-xs text-zinc-400 leading-relaxed">
+            Work towards a global human-machine ecosystem in which humans and intelligent machines can coexist, communicate, collaborate, and evolve together.
+          </p>
+        </div>
+      </div>
+
+      <p class="mt-6 font-mono-editorial text-[11px] text-zinc-500">
+        * These are long-term research and development ambitions, not claims of currently available products.
+      </p>
+    </div>
+  </section>
+
+  <!-- INVESTOR RELATIONS & 09/10 ABOUT + JOIN THE FUTURE -->
+  <section id="investors" class="py-24 border-b border-zinc-800/80">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 grid lg:grid-cols-12 gap-12 items-start reveal">
+      <div class="lg:col-span-6">
+        <span class="font-mono-editorial text-xs uppercase tracking-widest text-sky-400">Investor Relations &middot; Mentneo Venture</span>
+        <h2 class="font-serif-editorial text-4xl sm:text-5xl text-white mt-2 mb-4">
+          Be Part of the Human&ndash;Machine Revolution.
+        </h2>
+        <p class="text-zinc-400 text-sm sm:text-base leading-relaxed mb-6">
+          NEURASYN is a DeepTech venture under <strong class="text-white">Mentneo</strong> (<a href="https://mentneo.com" target="_blank" rel="noopener" class="underline text-sky-400">mentneo.com</a>), focused on the ecosystem connecting human intelligence, neuroscience, AI, 2.2mm semiconductors, and intelligent machines.
+        </p>
+
+        <div class="editorial-panel p-6 mb-6">
+          <div class="font-mono-editorial text-xs uppercase tracking-widest text-zinc-400 mb-3">09 &amp; 10 &middot; About &amp; Join The Future</div>
+          <p class="text-sm text-zinc-300 leading-relaxed">
+            Whether you are a researcher, engineer, scientist, investor, institution, or potential collaborator, we welcome people who share this vision. Let&rsquo;s build the next generation of human-machine intelligence together.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap gap-3">
+          <button data-open-modal="investor" class="px-7 py-3.5 rounded-full bg-white text-zinc-950 text-xs font-semibold hover:bg-sky-400 transition">
+            Become an Investor
+          </button>
+          <button data-open-modal="partner" class="px-7 py-3.5 rounded-full border border-zinc-700 text-white text-xs font-medium hover:border-white transition">
+            Strategic Partnerships
+          </button>
+        </div>
+      </div>
+
+      <div class="lg:col-span-6 space-y-6">
+        <div class="editorial-panel p-7">
+          <div class="font-mono-editorial text-xs uppercase tracking-widest text-zinc-400 mb-4">Investment Opportunities</div>
+          <ul class="space-y-3 text-sm text-zinc-200">
+            <li class="flex justify-between border-b border-zinc-800 pb-2"><span>01 &middot; Neural technology research</span><span class="font-mono-editorial text-sky-400">BCI / Signal</span></li>
+            <li class="flex justify-between border-b border-zinc-800 pb-2"><span>02 &middot; Advanced semiconductor development</span><span class="font-mono-editorial text-sky-400">2.2mm Chip</span></li>
+            <li class="flex justify-between border-b border-zinc-800 pb-2"><span>03 &middot; Brain-computer interfaces</span><span class="font-mono-editorial text-sky-400">Bi-Directional</span></li>
+            <li class="flex justify-between border-b border-zinc-800 pb-2"><span>04 &middot; AI and robotics</span><span class="font-mono-editorial text-sky-400">Autonomy</span></li>
+            <li class="flex justify-between"><span>05 &middot; Human-machine ecosystem infrastructure</span><span class="font-mono-editorial text-sky-400">Protocol</span></li>
+          </ul>
+        </div>
+
+        <div class="editorial-panel p-7">
+          <div class="font-mono-editorial text-xs uppercase tracking-widest text-zinc-400 mb-4">R&amp;D Resource Allocation Strategy</div>
+          <div class="space-y-3.5 text-xs">
+            <div>
+              <div class="flex justify-between text-zinc-300 mb-1"><span>2.2mm Neurochip &amp; Silicon R&amp;D</span><span class="font-mono-editorial text-sky-400">35%</span></div>
+              <div class="w-full h-1.5 bg-zinc-800"><div class="h-full bg-sky-400" style="width: 35%"></div></div>
+            </div>
+            <div>
+              <div class="flex justify-between text-zinc-300 mb-1"><span>BCI Signal Acquisition &amp; Neuroscience</span><span class="font-mono-editorial text-sky-400">30%</span></div>
+              <div class="w-full h-1.5 bg-zinc-800"><div class="h-full bg-white" style="width: 30%"></div></div>
+            </div>
+            <div>
+              <div class="flex justify-between text-zinc-300 mb-1"><span>Machine Intelligence &amp; Robotics</span><span class="font-mono-editorial text-sky-400">20%</span></div>
+              <div class="w-full h-1.5 bg-zinc-800"><div class="h-full bg-zinc-500" style="width: 20%"></div></div>
+            </div>
+            <div>
+              <div class="flex justify-between text-zinc-300 mb-1"><span>Unified Ecosystem &amp; Safety Ethics</span><span class="font-mono-editorial text-sky-400">15%</span></div>
+              <div class="w-full h-1.5 bg-zinc-800"><div class="h-full bg-zinc-600" style="width: 15%"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- FOOTER -->
-  <footer class="bg-[#faf9f6] border-t border-zinc-200 py-10 mt-10">
+  <footer class="bg-[#09090b] py-12">
     <div class="max-w-7xl mx-auto px-6 lg:px-10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-zinc-500">
       <div>
-        <strong class="text-zinc-950">NEURASYN</strong> &middot; A Mentneo DeepTech Venture (<a href="https://mentneo.com" target="_blank" rel="noopener" class="underline text-zinc-900">mentneo.com</a>)
+        <strong class="text-white">NEURASYN</strong> &middot; A Mentneo DeepTech Venture (<a href="https://mentneo.com" target="_blank" rel="noopener" class="underline text-zinc-300">mentneo.com</a>) &middot; Synchronizing Human and Machine Intelligence.
       </div>
       <div class="flex items-center gap-5">
-        <button id="open-terms-btn" class="underline hover:text-zinc-950 transition">Terms &amp; Conditions</button>
+        <button id="open-terms-btn" class="underline hover:text-white transition">Terms &amp; Conditions</button>
         <span>&copy; 2026 NEURASYN. All Rights Reserved.</span>
       </div>
     </div>
   </footer>
 
   <!-- TERMS & CONDITIONS MODAL -->
-  <div id="terms-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-zinc-950/60 backdrop-blur-sm p-4">
-    <div class="bg-white max-w-xl w-full p-8 border border-zinc-200 shadow-2xl relative max-h-[85vh] overflow-y-auto">
-      <button id="terms-close-btn" class="absolute top-5 right-5 w-8 h-8 text-zinc-500 hover:text-zinc-950 flex items-center justify-center text-xl" aria-label="Close terms">&times;</button>
-      <span class="font-mono-editorial text-xs uppercase tracking-widest text-zinc-500">NEURASYN &middot; Mentneo Venture</span>
-      <h3 class="font-serif-editorial text-3xl text-zinc-950 mt-1 mb-4">Terms, Conditions &amp; Data Notice</h3>
-      <div class="space-y-3 text-xs sm:text-sm text-zinc-600 leading-relaxed">
-        <p><strong class="text-zinc-950">1. R&amp;D Projections &amp; Simulations:</strong> All technical figures shown on this website (including 2.2mm chip architecture, target latency &lt; 2.4 ms, 1,024-channel targets, R&amp;D capital allocation percentages, and Phase 01&ndash;04 roadmap milestones) represent long-term research and development ambitions and interactive simulations, not claims of currently available commercial products or guaranteed performance.</p>
-        <p><strong class="text-zinc-950">2. Not Financial or Medical Advice:</strong> Information presented under Investor Relations is for informational and exploratory discussion purposes only and does not constitute a public offering, securities solicitation, or medical/clinical device claim.</p>
-        <p><strong class="text-zinc-950">3. Inquiry Data Handling (No Database):</strong> This static website does not use a backend database or third-party tracking API. When you submit the Investor or Partnership form, your inquiry is prepared as a direct email (<code class="font-mono-editorial">mailto:</code>) to the NEURASYN / Mentneo team and optionally cached locally in your own browser&rsquo;s <code class="font-mono-editorial">localStorage</code> for convenience.</p>
-        <p><strong class="text-zinc-950">4. Intellectual Property:</strong> All NEURASYN and Mentneo branding, concepts, and visual materials are &copy; 2026 NEURASYN (mentneo.com).</p>
+  <div id="terms-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-4">
+    <div class="bg-[#111115] max-w-xl w-full p-8 border border-zinc-800 shadow-2xl relative max-h-[85vh] overflow-y-auto text-zinc-300">
+      <button id="terms-close-btn" class="absolute top-5 right-5 w-8 h-8 text-zinc-400 hover:text-white flex items-center justify-center text-xl" aria-label="Close terms">&times;</button>
+      <span class="font-mono-editorial text-xs uppercase tracking-widest text-sky-400">NEURASYN &middot; Mentneo Venture</span>
+      <h3 class="font-serif-editorial text-3xl text-white mt-1 mb-4">Terms, Conditions &amp; Data Notice</h3>
+      <div class="space-y-3 text-xs sm:text-sm text-zinc-400 leading-relaxed">
+        <p><strong class="text-white">1. R&amp;D Projections &amp; Simulations:</strong> All technical figures shown on this website (including 2.2mm chip architecture, target latency &lt; 2.4 ms, 1,024-channel targets, R&amp;D capital allocation percentages, and Phase 01&ndash;04 roadmap milestones) represent long-term research and development ambitions and interactive simulations, not claims of currently available commercial products.</p>
+        <p><strong class="text-white">2. Not Financial or Medical Advice:</strong> Information presented under Investor Relations is for exploratory discussion purposes only and does not constitute a securities offering or medical device claim.</p>
+        <p><strong class="text-white">3. Inquiry Data Handling (No Database):</strong> This static website does not use a backend database or third-party tracking API. Submitting the form prepares a direct email (<code class="font-mono-editorial text-sky-400">mailto:chgroup22@gmail.com</code>) and stores a local copy in your browser&rsquo;s <code class="font-mono-editorial text-sky-400">localStorage</code>.</p>
+        <p><strong class="text-white">4. Intellectual Property:</strong> &copy; 2026 NEURASYN (A Mentneo DeepTech Venture &middot; mentneo.com). All Rights Reserved.</p>
       </div>
     </div>
   </div>
 
   <!-- INVESTOR / PARTNER MODAL -->
-  <div id="investor-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-zinc-950/60 backdrop-blur-sm p-4">
-    <div class="bg-white max-w-lg w-full p-8 border border-zinc-200 shadow-2xl relative">
-      <button id="modal-close-btn" class="absolute top-5 right-5 w-8 h-8 text-zinc-500 hover:text-zinc-950 flex items-center justify-center text-xl" aria-label="Close modal">&times;</button>
-      <span class="font-mono-editorial text-xs uppercase tracking-widest text-zinc-500">NEURASYN &middot; Mentneo Venture</span>
-      <h3 id="modal-title" class="font-serif-editorial text-3xl text-zinc-950 mt-1 mb-5">Become a NEURASYN Investor</h3>
+  <div id="investor-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-4">
+    <div class="bg-[#111115] max-w-lg w-full p-8 border border-zinc-800 shadow-2xl relative">
+      <button id="modal-close-btn" class="absolute top-5 right-5 w-8 h-8 text-zinc-400 hover:text-white flex items-center justify-center text-xl" aria-label="Close modal">&times;</button>
+      <span class="font-mono-editorial text-xs uppercase tracking-widest text-sky-400">NEURASYN &middot; Mentneo Venture</span>
+      <h3 id="modal-title" class="font-serif-editorial text-3xl text-white mt-1 mb-5">Become a NEURASYN Investor</h3>
 
       <form id="investor-form" class="space-y-4">
-        <input id="inq-name" type="text" required placeholder="Full Name" class="w-full px-4 py-2.5 border border-zinc-300 text-sm focus:outline-none focus:border-zinc-950" />
-        <input id="inq-org" type="text" required placeholder="Organization / Fund" class="w-full px-4 py-2.5 border border-zinc-300 text-sm focus:outline-none focus:border-zinc-950" />
-        <input id="inq-email" type="email" required placeholder="Email Address" class="w-full px-4 py-2.5 border border-zinc-300 text-sm focus:outline-none focus:border-zinc-950" />
-        <select id="inquiry-type" class="w-full px-3 py-2.5 border border-zinc-300 text-sm focus:outline-none focus:border-zinc-950">
+        <input id="inq-name" type="text" required placeholder="Full Name" class="w-full px-4 py-2.5 bg-zinc-900 border border-zinc-700 text-white text-sm focus:outline-none focus:border-sky-400" />
+        <input id="inq-org" type="text" required placeholder="Organization / Fund" class="w-full px-4 py-2.5 bg-zinc-900 border border-zinc-700 text-white text-sm focus:outline-none focus:border-sky-400" />
+        <input id="inq-email" type="email" required placeholder="Email Address" class="w-full px-4 py-2.5 bg-zinc-900 border border-zinc-700 text-white text-sm focus:outline-none focus:border-sky-400" />
+        <select id="inquiry-type" class="w-full px-3 py-2.5 bg-zinc-900 border border-zinc-700 text-white text-sm focus:outline-none focus:border-sky-400">
           <option>Venture / Angel Investment</option>
           <option>Strategic Partnership</option>
           <option>2.2mm Chip Research</option>
         </select>
-        <textarea id="inq-msg" rows="3" placeholder="Share your interest in NEURASYN..." class="w-full px-4 py-2.5 border border-zinc-300 text-sm focus:outline-none focus:border-zinc-950"></textarea>
-        <label class="flex items-start gap-2 text-xs text-zinc-600 cursor-pointer">
-          <input type="checkbox" required class="mt-0.5 accent-zinc-950" />
-          <span>I agree to the <button type="button" id="inline-terms-btn" class="underline text-zinc-950">Terms &amp; Conditions</button> and acknowledge these are R&amp;D projections.</span>
+        <textarea id="inq-msg" rows="3" placeholder="Share your interest in NEURASYN..." class="w-full px-4 py-2.5 bg-zinc-900 border border-zinc-700 text-white text-sm focus:outline-none focus:border-sky-400"></textarea>
+        <label class="flex items-start gap-2 text-xs text-zinc-400 cursor-pointer">
+          <input type="checkbox" required class="mt-0.5 accent-sky-400" />
+          <span>I agree to the <button type="button" id="inline-terms-btn" class="underline text-white">Terms &amp; Conditions</button> and acknowledge these are R&amp;D projections.</span>
         </label>
-        <button type="submit" class="w-full py-3 rounded-full bg-zinc-950 text-white text-sm font-medium hover:bg-blue-900 transition">
-          Send via Email (No Database)
+        <button type="submit" class="w-full py-3 rounded-full bg-white text-zinc-950 text-sm font-semibold hover:bg-sky-400 transition">
+          Send to chgroup22@gmail.com
         </button>
       </form>
 
       <div id="investor-form-success" class="hidden text-center py-6">
-        <h4 class="font-serif-editorial text-2xl text-zinc-950">Ready to Send</h4>
-        <p class="text-sm text-zinc-600 mt-2">Your email client has been opened with your inquiry details (no database or API used).</p>
-        <a id="mailto-fallback-link" href="#" class="inline-block mt-4 px-5 py-2 rounded-full bg-zinc-950 text-white text-xs font-medium">Open Email Draft</a>
+        <h4 class="font-serif-editorial text-2xl text-white">Ready to Send</h4>
+        <p class="text-sm text-zinc-400 mt-2">Your email client has been opened with your inquiry addressed to chgroup22@gmail.com.</p>
+        <a id="mailto-fallback-link" href="#" class="inline-block mt-4 px-5 py-2 rounded-full bg-white text-zinc-950 text-xs font-semibold">Open Email Draft</a>
       </div>
     </div>
   </div>
